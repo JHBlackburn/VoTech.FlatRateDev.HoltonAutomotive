@@ -10,6 +10,9 @@ import type { Route } from "./+types/root";
 import "./styles/app.css";
 
 export const links: Route.LinksFunction = () => [
+  { rel: "icon", href: "/favicon.ico?v=holton-h", sizes: "16x16 32x32 48x48" },
+  { rel: "icon", href: "/favicon.svg?v=holton-h", type: "image/svg+xml", sizes: "any" },
+  { rel: "apple-touch-icon", href: "/apple-touch-icon.png?v=holton-h", sizes: "180x180" },
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
   {
     rel: "preconnect",
