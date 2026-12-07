@@ -47,7 +47,7 @@ export function Contact() {
         </div>
         <div className="mt-10 border-t border-zinc-300 pt-8">
           <h3 className="mb-4 text-2xl font-extrabold text-zinc-950 sm:text-3xl">
-            Had a great experience?
+            Had a Great Experience?
           </h3>
           <a
             className="inline-flex w-full items-center justify-center gap-3 rounded-md bg-red-800 px-5 py-3 text-center text-sm font-extrabold text-white transition hover:bg-red-900 focus:outline-none focus:ring-2 focus:ring-red-700 focus:ring-offset-2 focus:ring-offset-[#f7f3ea] sm:w-auto"
@@ -65,7 +65,7 @@ export function Contact() {
                 decoding="async"
               />
             </span>
-            <span>Leave us a five star review</span>
+            <span>Leave Us a Five Star Review</span>
           </a>
         </div>
       </div>

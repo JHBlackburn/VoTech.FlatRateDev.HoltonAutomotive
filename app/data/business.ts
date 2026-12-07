@@ -38,7 +38,7 @@ export const business = {
   seo: {
     title: "Holton Automotive | Auto Repair in Gainesville, FL",
     description:
-      "Local Gainesville auto repair shop offering diagnostics, maintenance, AC repair, alignments, brakes, and general automotive service.",
+      "Local Gainesville auto repair shop offering diagnostics, maintenance, AC repair, pre-purchase inspections, brakes, and general automotive service.",
     keywords:
       "Holton Automotive, Gainesville auto repair, Gainesville mechanic, Mazda repair Gainesville, brake service, oil changes, AC repair",
     contactTitle: "Save Holton Automotive to Your Phone",

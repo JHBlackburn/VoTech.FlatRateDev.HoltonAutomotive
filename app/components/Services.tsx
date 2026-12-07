@@ -1,6 +1,6 @@
 import {
   BatteryCharging,
-  CircleGauge,
+  ClipboardCheck,
   Disc3,
   Fan,
   Gauge,
@@ -15,7 +15,7 @@ const services = [
   { name: "Oil Changes", icon: Gauge },
   { name: "Diagnostics", icon: SearchCheck },
   { name: "AC & Heating Repair", icon: Fan },
-  { name: "Alignments", icon: CircleGauge },
+  { name: "Pre-Purchase Inspections", icon: ClipboardCheck },
   { name: "Brake Service", icon: Disc3 },
   { name: "Starter & Alternator Repair", icon: BatteryCharging },
   { name: "Routine Maintenance", icon: Settings },
