@@ -20,6 +20,8 @@ export const business = {
   },
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=1720%20NW%2053rd%20Ave%20Gainesville%20FL%2032653",
+  reviewUrl:
+    "https://search.google.com/local/writereview?placeid=ChIJ5Ur9FXGk6IgR_gt2lTxHURQ",
   heroImage: "/images/holton-shop-front.png",
   ogImage: {
     src: "/images/holton-og.jpg",
