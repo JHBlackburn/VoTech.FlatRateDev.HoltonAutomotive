@@ -56,7 +56,7 @@ describe("home route", () => {
     expect(screen.queryByText(/Call to confirm current hours/i)).not.toBeInTheDocument();
 
     const reviewLink = screen.getByRole("link", {
-      name: "Had a great experience? Leave us a 5-star review",
+      name: "Leave us a five star review",
     });
     expect(reviewLink).toHaveAttribute(
       "href",
