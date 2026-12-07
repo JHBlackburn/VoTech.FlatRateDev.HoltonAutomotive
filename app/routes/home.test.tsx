@@ -47,7 +47,7 @@ describe("home route", () => {
     expect(screen.getByText(/Scan this QR code/i)).toBeInTheDocument();
   });
 
-  it("renders fixed weekday hours and appointment toast", () => {
+  it("renders fixed weekday hours and Google review link", () => {
     render(<Home />);
 
     expect(screen.getAllByText(business.hoursNote).length).toBeGreaterThan(0);
@@ -55,11 +55,16 @@ describe("home route", () => {
     expect(screen.getByText(/Call, save Holton Automotive to your phone/i)).toBeInTheDocument();
     expect(screen.queryByText(/Call to confirm current hours/i)).not.toBeInTheDocument();
 
-    fireEvent.click(screen.getByRole("button", { name: /Book an Appointment/i }));
-
-    expect(screen.getByRole("status")).toHaveTextContent(
-      "This would launch your appointments app (e.g., Square Appointments).",
+    const reviewLink = screen.getByRole("link", {
+      name: "Leave Us a Five Star Review",
+    });
+    expect(reviewLink).toHaveAttribute(
+      "href",
+      "https://search.google.com/local/writereview?placeid=ChIJ5Ur9FXGk6IgR_gt2lTxHURQ",
     );
+    expect(reviewLink).toHaveAttribute("target", "_blank");
+    expect(reviewLink).toHaveAttribute("rel", "noopener noreferrer");
+    expect(screen.queryByRole("button", { name: /Book an Appointment/i })).not.toBeInTheDocument();
   });
 
   it("opens and closes section background photos in a lightbox", () => {

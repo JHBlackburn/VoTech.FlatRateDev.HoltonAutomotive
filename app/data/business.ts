@@ -20,6 +20,8 @@ export const business = {
   },
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=1720%20NW%2053rd%20Ave%20Gainesville%20FL%2032653",
+  reviewUrl:
+    "https://search.google.com/local/writereview?placeid=ChIJ5Ur9FXGk6IgR_gt2lTxHURQ",
   heroImage: "/images/holton-shop-front.png",
   ogImage: {
     src: "/images/holton-og.jpg",
@@ -36,7 +38,7 @@ export const business = {
   seo: {
     title: "Holton Automotive | Auto Repair in Gainesville, FL",
     description:
-      "Local Gainesville auto repair shop offering diagnostics, maintenance, AC repair, alignments, brakes, and general automotive service.",
+      "Local Gainesville auto repair shop offering diagnostics, maintenance, AC repair, pre-purchase inspections, brakes, and general automotive service.",
     keywords:
       "Holton Automotive, Gainesville auto repair, Gainesville mechanic, Mazda repair Gainesville, brake service, oil changes, AC repair",
     contactTitle: "Save Holton Automotive to Your Phone",
