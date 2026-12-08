@@ -1,3 +1,18 @@
+# Development Workflow
+
+Unless the user explicitly instructs otherwise, start each new task on a new
+branch from the latest `origin/main`.
+
+At the end of each completed request:
+
+1. Run the relevant local verification checks.
+2. Commit the changes and push the working branch to `origin`.
+3. Open a pull request against `main`, or update the existing PR for follow-up changes.
+4. Check that Vercel successfully deploys the pushed branch as a preview.
+5. Return both the pull request link and the Vercel preview link, with the verification results.
+
+Do not merge the pull request or deploy to production unless the user asks for that separately.
+
 # Deployment Rules for React Router + Vercel
 
 This project uses React Router v7 with Vite and may use framework mode / SSR.
