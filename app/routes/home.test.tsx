@@ -1,7 +1,6 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { business } from "~/data/business";
-import { autoRepairSchema } from "~/utils/schema";
 import Home, { meta } from "./home";
 
 describe("home route", () => {
@@ -50,7 +49,7 @@ describe("home route", () => {
   it("renders fixed weekday hours and Google review link", () => {
     render(<Home />);
 
-    expect(screen.getAllByText(business.hoursNote).length).toBeGreaterThan(0);
+    expect(screen.getAllByText("Monday-Friday, 8:00 AM-5:30 PM").length).toBeGreaterThan(0);
     expect(screen.getByRole("link", { name: business.websiteDisplay })).toHaveAttribute("href", business.websiteUrl);
     expect(screen.getByText(/Call, save Holton Automotive to your phone/i)).toBeInTheDocument();
     expect(screen.queryByText(/Call to confirm current hours/i)).not.toBeInTheDocument();
@@ -89,13 +88,20 @@ describe("home route", () => {
     expect(screen.getByRole("dialog", { name: /Oil Service photo/i })).toBeInTheDocument();
   });
 
-  it("includes fixed weekday hours in structured data", () => {
-    expect(autoRepairSchema()).toMatchObject({
+  it("renders JSON-LD with Monday-Friday, 8:00 AM-5:30 PM hours", () => {
+    const { container } = render(<Home />);
+    const scripts = container.querySelectorAll('script[type="application/ld+json"]');
+
+    expect(scripts).toHaveLength(1);
+    expect(JSON.parse(scripts[0].textContent!)).toMatchObject({
+      "@context": "https://schema.org",
+      "@type": "AutoRepair",
+      name: business.name,
       openingHoursSpecification: [
         {
           "@type": "OpeningHoursSpecification",
-          dayOfWeek: business.openingHours.days,
-          opens: "08:30",
+          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          opens: "08:00",
           closes: "17:30",
         },
       ],
