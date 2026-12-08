@@ -12,10 +12,10 @@ export const business = {
   websiteUrl: "https://holtonautomotive.com",
   canonicalUrl: "https://holtonautomotive.com",
   contactCardFilename: "holton-automotive.vcf",
-  hoursNote: "Monday-Friday, 8:30 AM-5:30 PM",
+  hoursNote: "Monday-Friday, 8:00 AM-5:30 PM",
   openingHours: {
     days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-    opens: "08:30",
+    opens: "08:00",
     closes: "17:30",
   },
   mapsUrl:
